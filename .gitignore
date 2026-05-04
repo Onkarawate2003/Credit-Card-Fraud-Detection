@@ -1,0 +1,10 @@
+creditcard.csv
+models/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.vscode/
